@@ -1,2 +1,24 @@
+spring:
+  application:
+    name: openfda-mcp-server
+  main:
+    # stdio mode: Claude Desktop starts this JAR and talks to it over stdin/stdout,
+    # so no web server, no banner, and no console logs (they would corrupt the protocol).
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        name: chester-solution-health
+        version: 0.1.0
+        stdio: true
+
+logging:
+  threshold:
+    console: OFF
+  file:
+    name: ./logs/openfda-mcp-server.log
+
+
 openfda:
   api-key: ${OPENFDA_API_KEY:}

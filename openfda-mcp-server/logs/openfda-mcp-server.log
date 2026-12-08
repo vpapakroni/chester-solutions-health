@@ -1,0 +1,30 @@
+2026-12-07T14:34:24.591-05:00  INFO 15092 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplication      : Starting OpenfdaMcpServerApplication using Java 21.0.2 with PID 15092 (C:\dev\chester-solutions-health\openfda-mcp-server\target\classes started by vasil in C:\dev\chester-solutions-health\openfda-mcp-server)
+2026-12-07T14:34:24.593-05:00  INFO 15092 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T14:34:25.313-05:00  INFO 15092 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-12-07T14:34:25.351-05:00  WARN 15092 --- [openfda-mcp-server] [main] o.s.a.m.a.p.tool.SyncMcpToolProvider     : No tool methods found in the provided tool objects: []
+2026-12-07T14:34:25.352-05:00  INFO 15092 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-12-07T14:34:25.352-05:00  INFO 15092 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-12-07T14:34:25.353-05:00  INFO 15092 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-12-07T14:34:25.355-05:00  INFO 15092 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-12-07T14:34:25.356-05:00  INFO 15092 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-12-07T14:34:25.571-05:00  INFO 15092 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplication      : Started OpenfdaMcpServerApplication in 1.416 seconds (process running for 2.108)
+2026-12-07T21:36:19.111-05:00  INFO 23140 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Starting OpenfdaMcpServerApplicationTests using Java 25.0.1 with PID 23140 (started by vasil in C:\dev\chester-solutions-health\openfda-mcp-server)
+2026-12-07T21:36:19.113-05:00  INFO 23140 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T21:36:19.914-05:00  INFO 23140 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-12-07T21:36:19.973-05:00  WARN 23140 --- [openfda-mcp-server] [main] o.s.a.m.a.p.tool.SyncMcpToolProvider     : No tool methods found in the provided tool objects: []
+2026-12-07T21:36:19.974-05:00  INFO 23140 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-12-07T21:36:19.975-05:00  INFO 23140 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-12-07T21:36:19.979-05:00  INFO 23140 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-12-07T21:36:19.984-05:00  INFO 23140 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-12-07T21:36:19.986-05:00  INFO 23140 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-12-07T21:36:20.271-05:00  INFO 23140 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Started OpenfdaMcpServerApplicationTests in 1.471 seconds (process running for 5.642)
+2026-12-07T21:39:14.717-05:00  INFO 6404 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Starting OpenfdaMcpServerApplicationTests using Java 25.0.1 with PID 6404 (started by vasil in C:\dev\chester-solutions-health\openfda-mcp-server)
+2026-12-07T21:39:14.733-05:00  INFO 6404 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T21:39:17.279-05:00  INFO 6404 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-12-07T21:39:17.397-05:00  WARN 6404 --- [openfda-mcp-server] [main] o.s.a.m.a.p.tool.SyncMcpToolProvider     : No tool methods found in the provided tool objects: []
+2026-12-07T21:39:17.397-05:00  INFO 6404 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-12-07T21:39:17.397-05:00  INFO 6404 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-12-07T21:39:17.406-05:00  INFO 6404 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-12-07T21:39:17.406-05:00  INFO 6404 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-12-07T21:39:17.422-05:00  INFO 6404 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-12-07T21:39:18.251-05:00  INFO 6404 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Started OpenfdaMcpServerApplicationTests in 3.927 seconds (process running for 6.693)
