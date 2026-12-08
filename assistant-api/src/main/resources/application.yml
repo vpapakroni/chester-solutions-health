@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: assistant-api
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: claude-sonnet-5-5   # any current Claude model name from console.anthropic.com works
+          max-tokens: 2000
+    mcp:
+      client:
+        type: SYNC
+        request-timeout: 30s
+        toolcallback:
+          enabled: true
+        # assistant-api starts openfda-mcp-server itself over stdio (same as Claude Desktop does).
+        stdio:
+          connections:
+            chester-solution-health:
+              command: java
+              args:
+                - -jar
+                - C:/dev/chester-solutions-health/openfda-mcp-server/target/openfda-mcp-server-0.0.1-SNAPSHOT.jar
+              env:
+                OPENFDA_API_KEY: ${OPENFDA_API_KEY:}
+
+server:
+  port: 8080

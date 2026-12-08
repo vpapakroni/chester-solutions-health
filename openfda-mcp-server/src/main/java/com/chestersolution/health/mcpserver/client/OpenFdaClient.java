@@ -61,7 +61,10 @@ public class OpenFdaClient {
                     join(r.warnings()),
                     join(r.adverseReactions()),
                     join(r.dosageAndAdministration()),
-                    join(r.drugInteractions())));
+                    join(r.drugInteractions()),
+                    join(r.boxedWarning()),
+                    join(r.warningsAndCautions()),
+                    join(r.contraindications())));
         } catch (HttpClientErrorException.NotFound e) {
             // openFDA answers 404 when nothing matches the search.
             return Optional.empty();
@@ -82,6 +85,9 @@ public class OpenFdaClient {
             @JsonProperty("warnings") List<String> warnings,
             @JsonProperty("adverse_reactions") List<String> adverseReactions,
             @JsonProperty("dosage_and_administration") List<String> dosageAndAdministration,
-            @JsonProperty("drug_interactions") List<String> drugInteractions) {
+            @JsonProperty("drug_interactions") List<String> drugInteractions,
+            @JsonProperty("boxed_warning") List<String> boxedWarning,
+            @JsonProperty("warnings_and_cautions") List<String> warningsAndCautions,
+            @JsonProperty("contraindications") List<String> contraindications) {
     }
 }

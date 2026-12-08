@@ -1,0 +1,11 @@
+POST http://localhost:8080/api/ask
+Content-Type: application/json
+
+{"question": "What are the warnings for ibuprofen?"}
+
+###
+
+POST http://localhost:8080/api/ask
+Content-Type: application/json
+
+{"question": "What are the warnings for ENTRESTO?"}

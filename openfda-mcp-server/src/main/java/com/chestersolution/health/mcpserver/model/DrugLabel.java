@@ -9,6 +9,10 @@ public record DrugLabel(
         String warnings,
         String adverseReactions,
         String dosageAndAdministration,
-        String drugInteractions) {
+        String drugInteractions,
+        String boxedWarning,
+        String warningsAndCautions,
+        String contraindications
+        ) {
 }
 
