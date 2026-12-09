@@ -24,6 +24,17 @@ spring:
                 - C:/dev/chester-solutions-health/openfda-mcp-server/target/openfda-mcp-server-0.0.1-SNAPSHOT.jar
               env:
                 OPENFDA_API_KEY: ${OPENFDA_API_KEY:}
+  datasource:
+    url: jdbc:h2:file:./data/chester-health
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true   # browse the data at http://localhost:8080/h2-console (JDBC URL above)
 
 server:
   port: 8080

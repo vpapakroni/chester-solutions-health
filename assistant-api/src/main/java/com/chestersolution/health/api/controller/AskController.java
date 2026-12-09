@@ -1,7 +1,7 @@
 package com.chestersolution.health.api.controller;
 
 import com.chestersolution.health.api.model.AskRequest;
-import com.chestersolution.health.api.model.AssistantAnswer;
+import com.chestersolution.health.api.model.AskResponse;
 import com.chestersolution.health.api.service.AssistantService;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -19,7 +19,7 @@ public class AskController {
     }
 
     @PostMapping("/ask")
-    public AssistantAnswer ask(@RequestBody AskRequest request) {
+    public AskResponse ask(@RequestBody AskRequest request) {
         return assistantService.ask(request.question());
     }
 }

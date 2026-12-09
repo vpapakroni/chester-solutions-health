@@ -8,3 +8,23 @@
 2026-12-08T12:24:33.911-05:00  INFO 2136 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
 2026-12-08T12:24:33.914-05:00  INFO 2136 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
 2026-12-08T12:24:34.106-05:00  INFO 2136 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Started OpenfdaMcpServerApplicationTests in 1.18 seconds (process running for 3.574)
+2026-12-08T14:36:45.246-05:00  INFO 32076 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Starting OpenfdaMcpServerApplicationTests using Java 25.0.1 with PID 32076 (started by vasil in C:\dev\chester-solutions-health\openfda-mcp-server)
+2026-12-08T14:36:45.250-05:00  INFO 32076 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T14:36:46.022-05:00  INFO 32076 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-12-08T14:36:46.050-05:00  WARN 32076 --- [openfda-mcp-server] [main] o.s.a.m.a.p.tool.SyncMcpToolProvider     : No tool methods found in the provided tool objects: []
+2026-12-08T14:36:46.051-05:00  INFO 32076 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-12-08T14:36:46.051-05:00  INFO 32076 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-12-08T14:36:46.053-05:00  INFO 32076 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-12-08T14:36:46.054-05:00  INFO 32076 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-12-08T14:36:46.055-05:00  INFO 32076 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-12-08T14:36:46.241-05:00  INFO 32076 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Started OpenfdaMcpServerApplicationTests in 1.267 seconds (process running for 3.745)
+2026-12-08T14:37:42.613-05:00  INFO 13152 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Starting OpenfdaMcpServerApplicationTests using Java 25.0.1 with PID 13152 (started by vasil in C:\dev\chester-solutions-health\openfda-mcp-server)
+2026-12-08T14:37:42.614-05:00  INFO 13152 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-12-08T14:37:43.554-05:00  INFO 13152 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-12-08T14:37:43.596-05:00  WARN 13152 --- [openfda-mcp-server] [main] o.s.a.m.a.p.tool.SyncMcpToolProvider     : No tool methods found in the provided tool objects: []
+2026-12-08T14:37:43.597-05:00  INFO 13152 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-12-08T14:37:43.597-05:00  INFO 13152 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-12-08T14:37:43.600-05:00  INFO 13152 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-12-08T14:37:43.602-05:00  INFO 13152 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-12-08T14:37:43.605-05:00  INFO 13152 --- [openfda-mcp-server] [main] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-12-08T14:37:43.810-05:00  INFO 13152 --- [openfda-mcp-server] [main] c.c.h.m.OpenfdaMcpServerApplicationTests : Started OpenfdaMcpServerApplicationTests in 1.525 seconds (process running for 4.075)

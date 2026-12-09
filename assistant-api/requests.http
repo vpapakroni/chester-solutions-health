@@ -9,3 +9,33 @@ POST http://localhost:8080/api/ask
 Content-Type: application/json
 
 {"question": "What are the warnings for ENTRESTO?"}
+
+### Ask a question
+POST http://localhost:8080/api/ask
+Content-Type: application/json
+
+{"question": "What are the warnings for ENTRESTO?"}
+
+### Recent answers (newest first)
+GET http://localhost:8080/api/answers/recent
+
+### Answers waiting for review
+GET http://localhost:8080/api/answers/pending
+
+### Approve answer 1
+POST http://localhost:8080/api/answers/1/review
+Content-Type: application/json
+
+{"action": "APPROVE"}
+
+### Edit answer 1
+POST http://localhost:8080/api/answers/1/review
+Content-Type: application/json
+
+{"action": "EDIT", "editedAnswer": "Corrected answer text written by the reviewer."}
+
+### Reject answer 1
+POST http://localhost:8080/api/answers/1/review
+Content-Type: application/json
+
+{"action": "REJECT"}
