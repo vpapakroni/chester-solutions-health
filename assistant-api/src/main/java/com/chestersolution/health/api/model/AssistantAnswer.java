@@ -7,7 +7,7 @@ import java.util.List;
  * output into the record), and AssistantService then double-checks needsReview.
  */
 public record AssistantAnswer(
-        String answer,
+        String text,
         List<Citation> citations,
         Confidence confidence,
         boolean needsReview,

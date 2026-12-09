@@ -83,7 +83,7 @@ public class AssistantService {
             reasons.add("Flagged by model");
         }
         boolean needsReview = a.needsReview() || !reasons.isEmpty();
-        return new AssistantAnswer(a.answer(), a.citations(), a.confidence(), needsReview,
+        return new AssistantAnswer(a.text(), a.citations(), a.confidence(), needsReview,
                 needsReview ? String.join("; ", reasons) : "");
     }
 
@@ -95,7 +95,7 @@ public class AssistantService {
             boolean ok = i < verified.size() && verified.get(i);
             citations.add(new StoredCitation(c.drugName(), c.section(), c.quote(), ok));
         }
-        return new AnswerRecord(question, a.answer(), citations,
+        return new AnswerRecord(question, a.text(), citations,
                 a.confidence() == null ? null : a.confidence().name(),
                 a.needsReview(), a.reviewReason(), elapsedMs);
     }

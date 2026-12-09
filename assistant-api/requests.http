@@ -39,3 +39,11 @@ POST http://localhost:8080/api/answers/1/review
 Content-Type: application/json
 
 {"action": "REJECT"}
+
+
+###
+POST http://localhost:8080/api/ask
+Content-Type: application/json
+
+{"question": "What are the warnings for Advil?"}
+

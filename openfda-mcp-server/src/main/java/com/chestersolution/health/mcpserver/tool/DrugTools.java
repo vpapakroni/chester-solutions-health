@@ -21,8 +21,10 @@ public class DrugTools {
 
     @Tool(name = "getDrugLabel",
             description = "Get the official FDA drug label for a drug by brand or generic name "
-                    + "(e.g. 'Advil' or 'ibuprofen'). Returns the warnings, adverse reactions, "
-                    + "dosage and administration, and drug interactions sections. "
+                    + "(e.g. 'Advil' or 'ibuprofen'). Returns the product's brandName, genericName and "
+                    + "manufacturerName, plus label sections: boxedWarning, warningsAndCautions, warnings, "
+                    + "contraindications, adverseReactions, dosageAndAdministration, drugInteractions. "
+                    + "Check that brandName/genericName match the drug that was asked about. "
                     + "If found is false, the drug was not found in openFDA.")
     public DrugLabelResult getDrugLabel(
             @ToolParam(description = "Brand or generic drug name, e.g. 'Advil' or 'ibuprofen'") String drugName) {
