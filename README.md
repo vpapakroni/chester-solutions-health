@@ -186,6 +186,9 @@ chester-solutions-health/
 - **Native citations:** Anthropic's built-in Citations feature could replace prompt-based citations.
 - **Provider portability:** Spring AI makes it straightforward to swap Claude for another provider (e.g. Azure OpenAI) through configuration.
 
+## Demo
+https://github.com/user-attachments/assets/f19b13f6-f9cf-4542-a414-800c2b4860b7
+
 ## License
 
 MIT
