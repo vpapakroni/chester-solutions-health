@@ -1,0 +1,22 @@
+@if (items().length) {
+  <section class="recent">
+    <h2>Recent answers</h2>
+    <p class="muted">Click an answer to open it. Pending answers can be approved, edited or rejected.</p>
+    <ul>
+      @for (r of items(); track r.id) {
+        <li>
+          <button
+            type="button"
+            class="recent-item"
+            [class.selected]="r.id === selectedId()"
+            (click)="selected.emit(r)"
+          >
+            <span class="badge status-{{ r.status | lowercase }}">{{ r.status.replace('_', ' ') }}</span>
+            <span class="recent-q">{{ r.question }}</span>
+            <span class="muted">{{ r.confidence }}</span>
+          </button>
+        </li>
+      }
+    </ul>
+  </section>
+}

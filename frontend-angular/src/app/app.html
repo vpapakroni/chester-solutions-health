@@ -1,0 +1,49 @@
+<div class="page">
+  <header class="header">
+    <h1>Chester Solution Health</h1>
+    <p class="tagline">Answers about drugs from official FDA labels, with sources you can check.</p>
+  </header>
+
+  <div class="disclaimer" role="note">
+    For informational purposes only. This is not medical advice. Always follow your doctor's or
+    pharmacist's advice.
+  </div>
+
+  <form class="ask" (submit)="ask($event)">
+    <textarea
+      name="question"
+      rows="3"
+      placeholder="Ask about a drug, e.g. What are the warnings for Advil?"
+      [ngModel]="question()"
+      (ngModelChange)="question.set($event)"
+      (keydown)="onKeydown($event)"
+      [disabled]="loading()"
+    ></textarea>
+    <div class="ask-row">
+      <div class="examples">
+        @for (ex of examples; track ex) {
+          <button type="button" class="chip" (click)="question.set(ex)" [disabled]="loading()">
+            {{ ex }}
+          </button>
+        }
+      </div>
+      <button type="submit" class="primary" [disabled]="loading() || !question().trim()">
+        {{ loading() ? 'Checking FDA labels…' : 'Ask' }}
+      </button>
+    </div>
+  </form>
+
+  @if (loading()) {
+    <div class="loading">
+      Looking up the FDA label and writing an answer. This takes about 10 seconds.
+    </div>
+  }
+  @if (error(); as message) {
+    <div class="error">Something went wrong: {{ message }}</div>
+  }
+  @if (result(); as r) {
+    <app-answer-card [result]="r" (reviewed)="loadRecent()" />
+  }
+
+  <app-recent-list [items]="recent()" [selectedId]="result()?.id" (selected)="openRecent($event)" />
+</div>

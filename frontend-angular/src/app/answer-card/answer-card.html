@@ -1,0 +1,70 @@
+@let r = result();
+<section class="card">
+  @if (r.question) {
+    <p class="card-question">{{ r.question }}</p>
+  }
+  <div class="card-meta">
+    <span class="badge conf-{{ r.answer.confidence | lowercase }}">
+      Confidence: {{ r.answer.confidence }}
+    </span>
+    <span class="badge status-{{ status() | lowercase }}">{{ statusLabel() }}</span>
+    <span class="muted">#{{ r.id }} · {{ r.responseTimeMs / 1000 | number: '1.1-1' }}s</span>
+  </div>
+
+  @if (pending()) {
+    <div class="review-banner">
+      <strong>Needs review:</strong> {{ r.answer.reviewReason || 'Flagged for a human check.' }}
+      <div class="review-actions">
+        <button type="button" (click)="act('APPROVE')" [disabled]="busy()">Approve</button>
+        <button type="button" (click)="editing.set(true)" [disabled]="busy() || editing()">Edit</button>
+        <button type="button" class="danger" (click)="act('REJECT')" [disabled]="busy()">Reject</button>
+      </div>
+    </div>
+  }
+
+  @if (reviewError(); as message) {
+    <div class="error">Could not save the review: {{ message }}</div>
+  }
+
+  @if (editing()) {
+    <div class="edit">
+      <textarea rows="10" [ngModel]="editText()" (ngModelChange)="editText.set($event)"></textarea>
+      <div class="review-actions">
+        <button
+          type="button"
+          class="primary"
+          (click)="act('EDIT')"
+          [disabled]="busy() || !editText().trim()"
+        >
+          Save edit
+        </button>
+        <button type="button" (click)="editing.set(false)" [disabled]="busy()">Cancel</button>
+      </div>
+    </div>
+  } @else {
+    <p class="answer-text" [class.rejected]="status() === 'REJECTED'">{{ shownText() }}</p>
+  }
+
+  @if (r.answer.citations.length) {
+    <div class="citations">
+      <h3>Sources from the FDA label</h3>
+      <ol>
+        @for (c of r.answer.citations; track $index) {
+          <li>
+            <span class="cite-head">
+              {{ c.drugName }} · {{ c.section | sectionLabel }}
+              @if (c.verified === true) {
+                <span class="verified"> ✓ verified in label</span>
+              } @else if (c.verified === false) {
+                <span class="unverified"> ✗ not found in label</span>
+              }
+            </span>
+            <blockquote>“{{ c.quote }}”</blockquote>
+          </li>
+        }
+      </ol>
+    </div>
+  }
+
+  <p class="footnote">Label information only, not medical advice. Consult a doctor or pharmacist.</p>
+</section>
